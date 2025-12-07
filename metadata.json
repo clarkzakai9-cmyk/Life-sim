@@ -1,0 +1,5 @@
+{
+  "name": "LifeSim: A Gemini-Powered Life Simulation Game",
+  "description": "A text-based life simulation game where your choices, powered by Gemini, shape your destiny. Navigate through life's stages, face unique events, and see how your decisions impact your health, happiness, and wealth.",
+  "requestFramePermissions": []
+}
